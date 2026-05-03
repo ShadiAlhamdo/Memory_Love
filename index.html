@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دائرة الذكريات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الموسيقى -->
+    <audio id="bgMusic" loop>
+        <source src="singin.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- شاشة البداية -->
+    <div id="startOverlay">
+        <button id="startBtn">افتح عالمنا السحري ✨</button>
+    </div>
+
+    <!-- المشهد -->
+    <div id="scene">
+        <div class="center-line">
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none">
+                <path d="M50,0 Q80,250 50,500 T50,1000" fill="none" stroke="#ff4d6d" />
+            </svg>
+        </div>
+
+        <div class="carousel" id="carousel">
+            <div class="step frame-1" style="--angle: 0;"><img src="images/pic_1.jpg"><p>كطورتي</p></div>
+            <div class="step frame-2" style="--angle: 60;"><img src="images/pic_2.jpg"><p>لحظاتنا</p></div>
+            <div class="step frame-3" style="--angle: 120;"><img src="images/pic_3.jpg"><p>ذكريات</p></div>
+            <div class="step frame-4" style="--angle: 180;"><img src="images/pic_4.jpg"><p>ضحكات</p></div>
+            <div class="step frame-5" style="--angle: 240;"><img src="images/pic_5.jpeg"><p>حب لا ينتهي</p></div>
+            <div class="step frame-6" style="--angle: 300;"><img src="images/pic_6.jpeg"><p>وعد</p></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
